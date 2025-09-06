@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { generateVoucherCode } from "@/lib/voucher";
 
 export default function Home() {
   return (
@@ -24,6 +25,10 @@ export default function Home() {
             Save and see your changes instantly.
           </li>
         </ol>
+
+        <p className="font-mono">
+          Example voucher code: {generateVoucherCode()}
+        </p>
 
         <div className="flex gap-4 items-center flex-col sm:flex-row">
           <a
